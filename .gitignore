@@ -1,0 +1,21 @@
+# Gradle
+.gradle
+/build
+/*/build
+
+# IDE - Android Studio
+.idea
+*.iml
+.navigation
+capture.png
+*.apk
+*.jks
+*.keystore
+
+# Local Configuration (Crucial for Security)
+local.properties
+google-services.json
+
+# System Files
+.DS_Store
+Thumbs.db
